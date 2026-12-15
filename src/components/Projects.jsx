@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowUpRight, Check, Layers3 } from 'lucide-react'
+import { ArrowUpRight, Check, ChevronDown, Layers3 } from 'lucide-react'
 import { projectFilters, projects } from '../data/portfolio'
 import { SectionHeading } from './SectionHeading'
 
@@ -21,6 +21,24 @@ function ProjectMedia({ project }) {
     return <div className="project-media"><img src={project.image.src} alt={project.image.alt} width="1920" height="910" loading="lazy" /></div>
   }
   return null
+}
+
+// Opening a case study changes the page height, so scroll-driven animations need to re-measure.
+const remeasurePage = () => window.dispatchEvent(new Event('resize'))
+
+function CaseStudy({ project }) {
+  const { problem, approach, contributions, result } = project.caseStudy
+  return (
+    <details className="case-study" onToggle={remeasurePage}>
+      <summary className="project-link" aria-label={`${project.title} case study`}>Case study <ChevronDown size={16} aria-hidden="true" /></summary>
+      <dl>
+        <div><dt>Problem</dt><dd>{problem}</dd></div>
+        <div><dt>How it works</dt><dd>{approach}</dd></div>
+        <div><dt>What I did</dt><dd><ul>{contributions.map((item) => <li key={item}>{item}</li>)}</ul></dd></div>
+        <div><dt>Result</dt><dd>{result}</dd></div>
+      </dl>
+    </details>
+  )
 }
 
 function ProjectCard({ project }) {
@@ -49,8 +67,12 @@ function ProjectCard({ project }) {
           </div>
         )}
         <div className="tech-list">{project.tech.map((tech) => <span key={tech}>{tech}</span>)}</div>
-        <a className="project-link" href={`#case-${project.id}`} aria-label={`Read ${project.title} project summary`}>System brief <ArrowUpRight size={16} /></a>
-        <span id={`case-${project.id}`} className="anchor-target" />
+        {project.caseStudy && <CaseStudy project={project} />}
+        {project.links && (
+          <div className="project-links">
+            {project.links.map((link) => <a className="project-link" href={link.href} target="_blank" rel="noreferrer" key={link.href}>{link.label} <ArrowUpRight size={16} aria-hidden="true" /></a>)}
+          </div>
+        )}
       </div>
     </article>
   )
@@ -63,7 +85,7 @@ export function Projects() {
   return (
     <section id="projects" className="section projects-section">
       <div className="section-shell">
-        <SectionHeading index="03" eyebrow="Selected systems" title="Intelligence that leaves the lab." description="Production architectures built to reason, coordinate, and act across business-critical workflows." />
+        <SectionHeading index="03" eyebrow="Selected systems" title="Intelligence that leaves the lab." description="AI systems for sales, operations, and customer service, plus web development." />
         <div className="project-filter" role="group" aria-label="Filter projects by category">
           <Layers3 size={17} aria-hidden="true" />
           {projectFilters.map((item) => <button type="button" key={item} className={filter === item ? 'active' : ''} onClick={() => setFilter(item)} aria-pressed={filter === item}>{item}</button>)}

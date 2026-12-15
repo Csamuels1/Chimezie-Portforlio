@@ -36,7 +36,7 @@ export function Hero({ children, isReady }) {
           <span className="sr-only">{fullName}</span>
           <span aria-hidden="true">{typedName}<i className="typing-cursor" /></span>
         </h1>
-        <div className="hero-title-line hero-animate">AI Systems Engineer <b>·</b> Multi-Agent Architect <b>·</b> LLM Integration Specialist</div>
+        <div className="hero-title-line hero-animate">AI Automation Engineer <b>·</b> AI Agents <b>·</b> LLM Workflows <b>·</b> Voice AI</div>
         <p className="hero-tagline hero-animate" aria-label={tagline}>
           {tagline.split(' ').map((word, index) => <span className="tagline-word" aria-hidden="true" key={`${word}-${index}`}>{word}</span>)}
         </p>

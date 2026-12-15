@@ -44,4 +44,21 @@ describe('portfolio', () => {
     expect(screen.getByRole('link', { name: 'WhatsApp' })).toHaveAttribute('href', 'https://wa.me/2349074593435')
     expect(screen.getByRole('link', { name: /connect with me on linkedin/i })).toBeInTheDocument()
   })
+
+  it('shows the employment dates and title from the CV', () => {
+    render(<App />)
+    expect(screen.getByText('July 2024 - August 2026')).toBeInTheDocument()
+    expect(screen.getByText('May 2024 - July 2024')).toBeInTheDocument()
+    expect(screen.queryByText(/AI Systems Engineer/)).not.toBeInTheDocument()
+  })
+
+  it('opens a case study and links to the live website', () => {
+    render(<App />)
+    const summary = screen.getByLabelText('Odoo Multi-Agent ERP System case study')
+    fireEvent.click(summary)
+    expect(summary.closest('details')).toHaveAttribute('open')
+    fireEvent.click(screen.getByRole('button', { name: 'Web Development' }))
+    expect(screen.getByRole('heading', { name: 'CP Ice Marine Website' })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Visit site' })).toHaveAttribute('href', 'https://cp-ice-marine-limited.netlify.app/')
+  })
 })

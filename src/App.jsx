@@ -13,6 +13,7 @@ import { Projects } from './components/Projects'
 import { Skills } from './components/Skills'
 import { usePortfolioAnimations } from './animations/usePortfolioAnimations'
 import './App.css'
+import './case-studies.css'
 
 const HeroScene = lazy(() => import('./components/HeroScene'))
 

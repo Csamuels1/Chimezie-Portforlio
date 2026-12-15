@@ -6,7 +6,7 @@ export function Learning() {
   return (
     <section id="learning" className="section learning-section">
       <div className="section-shell">
-        <SectionHeading index="05" eyebrow="Currently learning" title="Compounding the fundamentals." description="A deliberate journey from automation engineering into full-stack machine learning systems." />
+        <SectionHeading index="05" eyebrow="Currently learning" title="Compounding the fundamentals." description="A deliberate journey from automation engineering into machine learning systems." />
         <div className="learning-list">
           {learning.map((item) => (
             <article className="learning-card" data-reveal key={item.number}>
@@ -20,7 +20,7 @@ export function Learning() {
             </article>
           ))}
         </div>
-        <a className="learning-link" href="https://linkedin.com/in/ifeanyi-chimezie-604001220" target="_blank" rel="noreferrer">Connect with me on LinkedIn <ArrowUpRight size={17} /></a>
+        <a className="learning-link" href="https://www.linkedin.com/in/chimezieifeanyisamuel" target="_blank" rel="noreferrer">Connect with me on LinkedIn <ArrowUpRight size={17} /></a>
       </div>
     </section>
   )

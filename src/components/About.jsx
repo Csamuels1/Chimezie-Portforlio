@@ -18,9 +18,9 @@ export function About() {
             <div className="portrait-label"><span>Based in</span>Port Harcourt, Nigeria</div>
           </div>
           <div className="about-copy" data-reveal>
-            <p className="about-lead">I&apos;m a mid-level AI Systems Engineer specialising in multi-agent architectures, LLM integration, and intelligent automation systems.</p>
-            <p>I build AI that doesn&apos;t just respond - it reasons, plans, and executes across complex workflows. From autonomous Odoo ERP agents to voice-powered customer service systems, I&apos;ve shipped production AI that businesses actually depend on daily.</p>
-            <p>I&apos;m expanding into Machine Learning engineering, Deep Learning, NLP, and MLOps - bridging the gap between AI automation and full-stack ML product development.</p>
+            <p className="about-lead">I&apos;m an AI Automation Engineer with 2+ years of experience building multi-agent systems, voice agents, and sales and CRM automation.</p>
+            <p>I do my best work where a messy business process needs to become a reliable, monitored automation that non-technical teams can run. My work ranges from Odoo ERP agents to voice agents that take bookings.</p>
+            <p>I&apos;m also studying Machine Learning, Deep Learning, NLP, and MLOps, so I can take on more of the ML side of the products I build.</p>
             <div className="about-lists">
               <div className="about-list">
                 <div className="mini-heading"><Workflow size={17} /> What I&apos;m building with</div>

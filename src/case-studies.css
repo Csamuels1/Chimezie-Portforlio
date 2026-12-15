@@ -1,0 +1,23 @@
+/* Case studies, project links, and multi-role timeline. */
+.case-study { margin-top: 27px; }
+.case-study .project-link { margin-top: 0; list-style: none; cursor: pointer; }
+.case-study summary::-webkit-details-marker { display: none; }
+.case-study .project-link:hover svg { transform: none; }
+.case-study[open] .project-link svg, .case-study[open] .project-link:hover svg { transform: rotate(180deg); }
+.case-study dl { display: grid; gap: 18px; margin: 20px 0 0; padding-top: 20px; border-top: 1px solid var(--border); }
+.case-study dt { margin-bottom: 6px; color: var(--gold-light); font-family: 'JetBrains Mono', monospace; font-size: 12px; }
+.case-study dd { margin: 0; color: #aeb7c7; font-size: 14px; line-height: 1.7; }
+.case-study ul { display: grid; gap: 8px; margin: 0; padding-left: 18px; }
+.case-study li::marker { color: var(--gold); }
+.project-card--featured .case-study { grid-column: 1 / -1; }
+.project-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+.timeline-entry { position: relative; }
+.timeline-entry + .timeline-entry { margin-top: 28px; }
+.timeline-entry .timeline-node { left: -77px; }
+
+@media (max-width: 960px) {
+  .timeline-entry .timeline-node { left: -58px; }
+}
+
+.education-card h3 ~ p { margin: 0 0 6px; color: var(--muted); }

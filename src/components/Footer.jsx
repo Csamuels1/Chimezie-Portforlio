@@ -9,7 +9,7 @@ export function Footer() {
       </div>
       <div className="footer-bottom">
         <span>© 2026 Chimezie Ifeanyi Samuel</span>
-        <span>AI Systems Engineer</span>
+        <span>AI Automation Engineer</span>
         <nav aria-label="Footer navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
       </div>
     </footer>
