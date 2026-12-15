@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { BriefcaseBusiness, Check, CodeXml, LoaderCircle, Mail, MapPin, MessageCircle, Phone, Send } from 'lucide-react'
+import { Check, LoaderCircle, Mail, MapPin, Phone, Send } from 'lucide-react'
+import { GitHubIcon, LinkedInIcon, WhatsAppIcon } from './BrandIcons'
 import { SectionHeading } from './SectionHeading'
 
 const encode = (data) => new URLSearchParams(data).toString()
@@ -46,14 +47,15 @@ export function Contact() {
             <p className="response-time">Usually responds within 24 hours</p>
             <div className="contact-list">
               <a href="mailto:ichimezie7@gmail.com"><Mail size={19} /><span><small>Email</small>ichimezie7@gmail.com</span></a>
-              <a href="tel:+2347046803829"><Phone size={19} /><span><small>Phone</small>+234 70 4680 3829</span></a>
+              <a href="tel:+2347046803829"><Phone size={19} /><span><small>Phone (calls)</small>+234 704 680 3829</span></a>
+              <a href="https://wa.me/2349074593435" target="_blank" rel="noreferrer"><WhatsAppIcon size={19} /><span><small>WhatsApp</small>+234 907 459 3435</span></a>
               <div><MapPin size={19} /><span><small>Location</small>Port Harcourt, Nigeria · Remote-first</span></div>
             </div>
             <div className="social-links" aria-label="Social links">
-              <a href="https://linkedin.com/in/ifeanyi-chimezie-604001220" target="_blank" rel="noreferrer" aria-label="LinkedIn"><BriefcaseBusiness /></a>
-              <a href="https://github.com/Csamuels1" target="_blank" rel="noreferrer" aria-label="GitHub"><CodeXml /></a>
+              <a href="https://www.linkedin.com/in/chimezieifeanyisamuel" target="_blank" rel="noreferrer" aria-label="LinkedIn"><LinkedInIcon /></a>
+              <a href="https://github.com/Csamuels1" target="_blank" rel="noreferrer" aria-label="GitHub"><GitHubIcon /></a>
               <a href="mailto:ichimezie7@gmail.com" aria-label="Email"><Mail /></a>
-              <a href="https://wa.me/2349074593435" target="_blank" rel="noreferrer" aria-label="WhatsApp"><MessageCircle /></a>
+              <a href="https://wa.me/2349074593435" target="_blank" rel="noreferrer" aria-label="WhatsApp"><WhatsAppIcon /></a>
             </div>
           </div>
           <form className="contact-form" name="portfolio-contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={submitForm} data-reveal>
