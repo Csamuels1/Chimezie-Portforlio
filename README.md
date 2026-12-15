@@ -1,6 +1,6 @@
 # Chimezie Ifeanyi Samuel - Portfolio
 
-A production-ready portfolio for an AI Systems Engineer specialising in multi-agent architecture, LLM integration, conversational AI, and intelligent automation.
+A production-ready portfolio for an AI Automation Engineer working on AI agents, LLM workflows, and voice AI.
 
 ## Stack
 
@@ -38,6 +38,9 @@ Current media lives in `src/assets/portfolio/`:
 - `sdr-workflow.png`: SDR Transcript Automation System
 - `retell-car-rental.png`: Retell car rental voice agent
 - `retell-lead.png`: Retell real estate lead qualification agent
+- `cp-ice-marine.jpg`: CP Ice Marine website
+
+The link-preview image is `public/og-image.jpg` (1200 x 630).
 
 The Odoo Multi-Agent ERP and AI Lead Qualification cards are intentionally text-led. Do not add empty media frames or placeholder artwork when screenshots are unavailable.
 
@@ -61,6 +64,7 @@ The repository includes `netlify.toml` with the production build command, publis
 
 ## Maintenance
 
+- Keep dates, titles, and results in line with the CV.
 - Update time-sensitive learning progress in `src/data/portfolio.js`.
 - Keep project screenshots compressed and preserve meaningful alt text.
 - Run the full lint, test, build, responsive, and reduced-motion checks after changing animations or layout.
